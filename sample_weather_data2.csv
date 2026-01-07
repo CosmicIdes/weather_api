@@ -1,0 +1,2 @@
+location,region,current_temp_f,current_conditions,forecast_date,forecasted_maxtemp_f,forecasted_mintemp_f,forecast_condition,sunrise,sunset,moon_phase,timezone_id,local_time
+Louisville,Kentucky,60.1,Clear,2026-01-08,53.0,33.6,Overcast ,08:00 AM,05:40 PM,Waning Gibbous,America/Kentucky/Louisville,2026-01-06 18:12
